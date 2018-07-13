@@ -65,7 +65,7 @@ Documentation also contains code snippets to show usage of particular methods, c
 
 Following concepts are described:
 
- * [[Initialization & config|Initialization and config]]
+ * [[Initialization and config]]
  * [[Accounts]]
  * [[User authentication]]
  * [[Transactions]]
